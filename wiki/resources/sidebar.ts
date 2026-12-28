@@ -53,6 +53,7 @@ const sidebar = [
                     { text: "Project Ideas", link: "/resources/general/project-ideas" },
                     { text: "Floating Point Numbers", link: "/resources/general/floating-point" },
                     { text: "Random Number Generation", link: "/resources/general/random" },
+                    { text: "Smart pointers", link: "/resources/general/smart-ptr" },
                 ],
                 collapsed: true,
             },
